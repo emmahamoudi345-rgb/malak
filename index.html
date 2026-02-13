@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kulliyadda Qaranka | Somali National College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS STYLE - DHAMMAAN HALKAN AYAY KU JIRAAN */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background-color: #f4f7f6;
+        }
+
+        /* Navigation */
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: #ffcc00;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Hero Section (Sawirka Weyn) */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1541339907198-e08756defeec?q=80&w=1470&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            max-width: 700px;
+        }
+
+        .btn {
+            background: #ffcc00;
+            color: #003366;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #003366;
+        }
+
+        /* Course Cards */
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .card-info h3 {
+            margin-bottom: 10px;
+            color: #003366;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            nav ul { display: none; }
+            .hero-content h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SNC<span>College</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Hoyga</a></li>
+                <li><a href="#">Kulliyadaha</a></li>
+                <li><a href="#">Wararka</a></li>
+                <li><a href="#">Nala Xiriir</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Baro Aqoon Isbedel Sameyneysa</h1>
+            <p>Ku soo dhowow mid ka mid ah kulliyadaha ugu horreeya dalka ee lagu barto Tiknoolajiyadda, Caafimaadka iyo Ganacsiga.</p>
+            <a href="#" class="btn">Isdiiwaangeli Hadda</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-title">
+            <h2>Kulliyadaha aan bixino</h2>
+            <p>Dooro takhasuska aad rabto inaad noloshaada ku horumariso</p>
+        </div>
+
+        <div class="course-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=600" alt="IT">
+                <div class="card-info">
+                    <h3>Computer Science</h3>
+                    <p>Baro dhismaha websites-ka, software-ka iyo amniga internetka (Cybersecurity).</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=600" alt="Health">
+                <div class="card-info">
+                    <h3>Caafimaadka (Nursing)</h3>
+                    <p>Barashada cilmiga kalkaaliyennimada iyo sidii loo daryeeli lahaa bukaanka.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1454165833767-027ffea9e77b?q=80&w=600" alt="Business">
+                <div class="card-info">
+                    <h3>Maamulka Ganacsiga</h3>
+                    <p>Baro maamulka shirkadaha, xisaabaadka, iyo suuq-geynta casriga ah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Somali National College. Dhammaan xuquuqdu waa dhowran tahay.</p>
+        <p>Hargeisa, Somalia | Tel: +252 63 XXXXXXX</p>
+    </footer>
+
+</body>
+</html>
